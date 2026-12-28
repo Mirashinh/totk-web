@@ -1,0 +1,162 @@
+@font-face {
+  font-family: Triforce;
+  src: url(https://assets.codepen.io/37111/Triforce.ttf);
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.naviwow {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Triforce, sans-serif;
+    color: #fff;
+    text-shadow: 3px 3px 5px black;
+    text-align: center;
+    letter-spacing: 2px;
+    background-image: url(link_epona.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+body {
+	margin: 0;
+	background-color: #75f08c;
+  }
+  
+  div.barrehaut {
+	height: 65px;
+	width: 100%;
+	min-width: 850px;
+	background-color: #ffffffff;
+  
+  }
+  
+  div.logo {
+	height: 65px;
+	width: 180px;
+  }
+  
+  img.info {
+	width: 100%;
+	max-height: 65px;
+	max-width: 90px;
+  }
+  
+  h1.logo {
+	font-family: "The Wild Breath of Zelda";
+	color: black;
+	font-size: 50px;
+	position: relative;
+	width: 100%;
+	bottom: 100px;
+	left: 85px;
+  }
+  
+  div.boutons {
+	font-family: "The Wild Breath of Zelda";
+	font-size: 35px;
+	height: 65px;
+	background-color: white;
+	width: 100%;
+	max-width: fit-content;
+	min-width: 1030px;
+	position: relative;
+	bottom: 65px;
+	left: 180px;
+  }
+  
+  div.boutons table {
+	position: relative;
+	border-spacing: 60px 10px;
+	text-align: center;
+	border: 0;
+  }
+  
+  div.boutons a {
+	color: black;
+  }
+  
+  div.boutons a:hover {
+	color: green;
+  }
+  
+  div.contenupage {
+	height: 1900px;
+	min-width: 1210px;
+	
+  }
+
+h1 .naviwow {
+	font-size: 5rem;
+	margin: 0;
+	text-shadow: 3px 3px 0px black, 3px 3px 5px black;
+}
+
+h2 .naviwow{
+	font-size: 4rem;
+	color: #d52e2e;
+	margin: 0 0 15px;
+	text-transform: uppercase;
+}
+
+.key {
+	display: inline-block;
+	box-sizing: border-box;
+	padding: 10px;
+	--keySize: 7.5rem;
+	width: var(--keySize);
+	height: var(--keySize);
+	background-color: rgb(0 0 0 / 20%);
+	vertical-align: top;
+	border-radius: 4px;
+	margin: 5px 10px;
+	border: 2px solid #fff;
+	color: #fff;
+	text-transform: uppercase;
+	transition: all 0.1s;
+	cursor: pointer;
+	user-select: none;
+}
+.key * { 
+	pointer-events: none;
+}
+.key kbd {
+	display: block;
+	font-family: inherit;
+	font-size: 3rem;
+	margin: 5px 0 8px;
+}
+.key span {
+	display: block;
+	font-size: 1rem;
+	line-height: 1.2;
+}
+.key.playing {
+	animation: keyAnim 0.1s 2 alternate;
+}
+
+@media screen and (max-width: 500px) {
+	html {
+		font-size: 10px;
+	}
+	.key {
+		--keySize: 9rem;
+	}
+}
+
+canvas{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

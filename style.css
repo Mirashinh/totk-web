@@ -1,0 +1,283 @@
+@font-face {
+  font-family: 'The Wild Breath of Zelda';
+  src: url('Fonts/The Wild Breath of Zelda.otf') format('opentype')
+}
+
+body {
+  margin: 0;
+  background-color: #75f08c;
+  text-shadow: 5px 3px 4px rgba(0,0,0,0.87);
+
+}
+
+div.barrehaut {
+  height: 65px;
+  width: 100%;
+  min-width: 850px;
+  background-color: #ffffffff;
+
+}
+
+div.logo {
+  height: 65px;
+  width: 180px;
+}
+
+img.info {
+  width: 100%;
+  max-height: 65px;
+  max-width: 90px;
+}
+
+h1.logo {
+  font-family: "The Wild Breath of Zelda";
+  color: black;
+  font-size: 50px;
+  position: relative;
+  width: 100%;
+  bottom: 100px;
+  left: 85px
+}
+
+div.boutons {
+  font-family: "The Wild Breath of Zelda";
+  font-size: 35px;
+  height: 65px;
+  background-color: white;
+  width: 100%;
+  max-width: fit-content;
+  min-width: 1030px;
+  position: relative;
+  bottom: 65px;
+  left: 180px;
+}
+
+div.boutons table {
+  position: relative;
+  border-spacing: 60px 10px;
+  text-align: center;
+  border: 0;
+}
+
+div.boutons a {
+  color: black;
+}
+
+div.boutons a:hover {
+  color: green;
+}
+
+div.contenupage {
+  height: 1900px;
+  min-width: 1210px;
+  
+}
+
+img.infoimagetotk {
+  background-color: black;
+  margin-top: 0px;
+  width: 100%;
+  margin-bottom: 0px;
+}
+
+img.infoimagetotk1 {
+  background-color: black;
+  margin-top: -10px;
+  width: 100%;
+  margin-bottom: 0px;
+}
+
+img.infoimagetotk2 {
+  background-color: black;
+  margin-top: -10px;
+  width: 100%;
+  margin-bottom: -10px;
+}
+.texteimage1{
+  font-family: "The Wild Breath of Zelda";
+  text-align:center;
+  position: absolute;
+  width: 100%;
+  color: white;
+  min-width: 1210px;
+  font-size: 30px;
+  
+}
+
+div.contenu_recette{
+ background-color:white;
+ width: 80%;
+ height: 5000px;
+ margin-left: 130px;
+ padding-top:10px;
+ 
+}
+div.contenu_recette h1{
+ text-align: center;
+ font-size: 50px;
+ font-family: "The Wild Breath of Zelda";
+
+}
+
+.imagerecette1{
+ padding-left:5%;
+ width: 90%;
+
+}
+.imagerecette{
+ width: 80px;
+ height: 80px;
+ padding-top: 80px;
+ font-family: "The Wild Breath of Zelda";
+ padding-left: 60px;
+ padding-bottom: 40px;
+ min-width:700px;
+ transition: transform .2s;
+}
+
+.descriptionrecette{
+ position: relative;
+ bottom : 110px;
+ left : 150px;
+}
+
+.imagerecette img{
+ width: 120px;
+ height: 120px;
+ min-width: 120px;
+ min-height: 120px;
+}
+
+.tuto_soldat{
+ background-color: white;
+ position: relative;
+ bottom: 250px;
+ margin-left:25%;
+ margin-bottom:-100px;
+ margin-top:-100px;
+}
+
+.img_soldat {
+  width: 100px;
+  height: 150px;
+  position: relative;
+  bottom: 400px;
+  left: 70px;
+  min-width: 100px;
+  z-index: 2; 
+}
+
+.titrego {
+  position: relative;
+  bottom: 185px;
+  text-align: center;
+  left: 0px;
+  font-family: "The Wild Breath of Zelda";
+  font-size: 100px;
+  min-width: 900px;
+  z-index: 2; 
+}
+
+.box_soldat {
+  width: 85%;
+  height: 150px;
+  background-color: white;
+  border-radius: 30px;
+  position: relative;
+  left: 40px;
+  margin: 30px;
+  min-width: 900px;
+  transition: transform .2s;	
+  z-index: 1; 
+}
+
+.box_soldat:hover {
+  transform: scale(1.1);
+}
+
+.imagerecette:hover{
+  transform: scale(1.1);
+}
+
+.titrepre{
+ color: white;
+ opacity: 0.65;
+ position:absolute;
+ left: 100px;
+}
+
+.description10{
+ left: 80px;
+ position:absolute;
+ top:120px;
+ font-size: 20px;
+ min-width: 1100px;
+ width:90%;
+}
+
+.description10 p, .description10 li {
+ font-family: "Roboto";
+ 
+}
+
+body.pagemusic{
+    background-image: url(bgmusic.jpg);
+    box-sizing: border-box;
+    margin: 0;
+    background-size: cover;
+    background-attachment: fixed;
+    justify-content: center;
+    height: 100%;
+}
+
+.audio1{
+  position:relative;
+  top:100px;
+  left:100px;
+
+}
+
+.ost1 h1{
+  position:absolute;
+ left:140px;
+ top:70px;
+ font-family: "The Wild Breath of Zelda";
+}
+.audio2{
+  position:relative;
+  top:43px;
+  left:500px;
+
+}
+
+.ost2 h1{
+  position:absolute;
+ left:540px;
+ top:70px;
+ font-family: "The Wild Breath of Zelda";
+}
+
+.audio3{
+  position:relative;
+  left:900px;
+  top:-15px;
+
+}
+
+.ost3 h1{
+  position:absolute;
+ left:940px;
+ top:70px;
+ font-family: "The Wild Breath of Zelda";
+}
+
+.bas{
+  position:relative;
+  top:200px;
+}
+
+.bas h1{
+ position:absolute;
+ top:-20px;
+}
+
